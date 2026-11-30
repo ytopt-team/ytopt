@@ -1,6 +1,6 @@
 # agenticHPO: Agentic AI for Hyperparameter Optimization in AI for Science and Engineering
 
-agenticHPO is an agentic workflow framework for Hyperparameter Optimization (HPO) using Academy ((https://github.com/academy-agents/academy). It requires to install academy 
+agenticHPO is an agentic workflow framework for Hyperparameter Optimization (HPO) using Academy (https://github.com/academy-agents/academy). It requires to install academy 
 ``` 
 pip install academy-py 
 ```
