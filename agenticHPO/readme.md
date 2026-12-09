@@ -19,4 +19,4 @@ pip install langchain-openai
 - hpo.py is the HPO for KANs (See https://github.com/ytopt-team/ytopt/tree/main/agenticHPO/KANs for the details)
 - It recommands to create a conda environment to run the script on a machine at Argonne network.
 - It requires access to an OpenAI compatible language model API.
-- It supports OpenAI GPT6 and Google Gemini4 via Argonne Argo API (https://argo.anl.gov). Check Argonne Argo API document for latest model support. 
+- It supports OpenAI GPT6, Google Gemini4, and Anthropic Claude5.5 via Argonne Argo API (https://argo.anl.gov). Check Argonne Argo API document for latest model support. 
