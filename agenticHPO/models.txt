@@ -9,6 +9,9 @@ gemini4hydrogen
 gpt6luna
 gpt6sol
 gpt6astra
+claudeopus55
+claudesonnet55
+claudehaiku55
 
 Access token:
 Argonne account name

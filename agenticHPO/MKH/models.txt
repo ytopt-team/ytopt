@@ -3,11 +3,15 @@ https://apps.inside.anl.gov/argoapi/v1
 
 Models:
 
-gpt56terra
-gpt56luna
-gpt56sol
-gemini35flash
-#claudeopus5
+gemini4argon
+gemini4carbon
+gemini4hydrogen
+gpt6luna
+gpt6sol
+gpt6astra
+claudeopus55
+claudesonnet55
+claudehaiku55
 
 Access token:
 Argonne account name
