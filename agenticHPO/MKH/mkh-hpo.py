@@ -636,7 +636,7 @@ async def main() -> int:
             },
         )
 
-        msg = ' as a starting point, use Bayesian Optimization to search the parameter space cs to choose the values for mixing_ratio, sigmoid_ratio, gaussian_ratio, coef0_param, C_param, execute the function compute_avg_accuracy to maximize the metric avg_accuracy. avg_accuracy is equal or bigger than the constraint 0.97 for stopping the run. At the end of all the runs, present the maximum of all avg_accuracy values with the configuration of mixing_ratio, sigmoid_ratio, gaussian_ratio, coef0_param, C_param'
+        msg = ' as a starting point, use Bayesian Optimization to search the parameter space cs to choose the values for mixing_ratio, sigmoid_ratio, gaussian_ratio, coef0_param, C_param, execute the function compute_avg_accuracy to maximize the metric avg_accuracy. avg_accuracy is equal or bigger than the constraint 0.97 for stopping. At the end of all the runs, present the maximum of all avg_accuracy values with the configuration of mixing_ratio, sigmoid_ratio, gaussian_ratio, coef0_param, C_param'
         #print(msg)
         logger.info(
             'Invoking process("%s") on %s',
